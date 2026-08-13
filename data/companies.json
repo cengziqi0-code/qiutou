@@ -1,0 +1,452 @@
+[
+  {
+    "id": "tencent",
+    "name": "腾讯",
+    "industry": "互联网",
+    "cities": ["深圳", "北京", "上海", "广州", "成都", "杭州"],
+    "tags": ["研发", "产品", "数据分析", "运营", "游戏", "设计", "AI"],
+    "keywords": ["Python", "SQL", "数据分析", "产品", "游戏", "AI", "运营"],
+    "url": "https://join.qq.com/",
+    "note": "校招网申入口；游戏相关岗位多在 IEG"
+  },
+  {
+    "id": "alibaba",
+    "name": "阿里巴巴",
+    "industry": "互联网",
+    "cities": ["杭州", "北京", "上海", "深圳", "广州"],
+    "tags": ["研发", "产品", "数据分析", "运营", "商业分析", "AI"],
+    "keywords": ["Java", "Python", "SQL", "数据分析", "产品", "AI"],
+    "url": "https://talent.alibaba.com/",
+    "note": "校园招聘请走阿里人才官网校招频道"
+  },
+  {
+    "id": "bytedance",
+    "name": "字节跳动",
+    "industry": "互联网",
+    "cities": ["北京", "上海", "深圳", "杭州", "广州", "成都"],
+    "tags": ["研发", "产品", "数据分析", "运营", "算法", "AI"],
+    "keywords": ["Python", "SQL", "数据分析", "算法", "产品", "AI"],
+    "url": "https://jobs.bytedance.com/campus",
+    "note": "校招官网为投递唯一入口"
+  },
+  {
+    "id": "meituan",
+    "name": "美团",
+    "industry": "互联网",
+    "cities": ["北京", "上海", "深圳", "成都"],
+    "tags": ["研发", "产品", "数据分析", "运营", "商业分析"],
+    "keywords": ["Python", "SQL", "数据分析", "产品", "运营"],
+    "url": "https://campus.meituan.com/",
+    "note": "本地生活，数据/产品岗较多"
+  },
+  {
+    "id": "jd",
+    "name": "京东",
+    "industry": "互联网",
+    "cities": ["北京", "上海", "成都", "西安"],
+    "tags": ["研发", "产品", "数据分析", "运营", "供应链"],
+    "keywords": ["Java", "Python", "SQL", "数据分析", "运营"],
+    "url": "https://campus.jd.com/",
+    "note": "零售与物流岗位量大"
+  },
+  {
+    "id": "netease",
+    "name": "网易",
+    "industry": "互联网",
+    "cities": ["杭州", "广州", "北京", "上海"],
+    "tags": ["研发", "产品", "游戏", "运营", "数据分析"],
+    "keywords": ["Python", "游戏", "产品", "运营", "数据分析"],
+    "url": "https://campus.163.com/",
+    "note": "含互联网业务；游戏另见雷火"
+  },
+  {
+    "id": "netease-games",
+    "name": "网易游戏 / 雷火",
+    "industry": "游戏",
+    "cities": ["杭州", "上海", "广州"],
+    "tags": ["游戏", "研发", "产品", "运营", "数据分析", "设计"],
+    "keywords": ["游戏", "产品", "运营", "数据分析", "Python"],
+    "url": "https://game.campus.163.com/",
+    "note": "网易游戏校招入口"
+  },
+  {
+    "id": "baidu",
+    "name": "百度",
+    "industry": "互联网",
+    "cities": ["北京", "上海", "深圳"],
+    "tags": ["研发", "算法", "AI", "产品", "数据分析"],
+    "keywords": ["Python", "算法", "AI", "数据分析", "产品"],
+    "url": "https://talent.baidu.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "xiaomi",
+    "name": "小米",
+    "industry": "消费电子",
+    "cities": ["北京", "深圳", "上海", "南京"],
+    "tags": ["研发", "产品", "供应链", "数据分析", "设计"],
+    "keywords": ["Java", "Python", "产品", "数据分析"],
+    "url": "https://hr.xiaomi.com/website/campus.html",
+    "note": "硬件 + 互联网双栈"
+  },
+  {
+    "id": "huawei",
+    "name": "华为",
+    "industry": "通信 / 科技",
+    "cities": ["深圳", "东莞", "北京", "上海", "杭州", "西安", "成都", "武汉"],
+    "tags": ["研发", "算法", "产品", "供应链", "销售"],
+    "keywords": ["C++", "Java", "算法", "产品"],
+    "url": "https://career.huawei.com/reccampus/index_cn.html",
+    "note": "应届生走校园招聘频道"
+  },
+  {
+    "id": "kuaishou",
+    "name": "快手",
+    "industry": "互联网",
+    "cities": ["北京", "上海", "深圳", "杭州"],
+    "tags": ["研发", "算法", "产品", "数据分析", "运营"],
+    "keywords": ["Python", "SQL", "算法", "数据分析", "产品"],
+    "url": "https://campus.kuaishou.cn/",
+    "note": "短视频 / 商业化数据岗较多"
+  },
+  {
+    "id": "xiaohongshu",
+    "name": "小红书",
+    "industry": "互联网",
+    "cities": ["上海", "北京"],
+    "tags": ["研发", "产品", "运营", "数据分析", "商业分析"],
+    "keywords": ["Python", "SQL", "数据分析", "运营", "产品"],
+    "url": "https://campus.xiaohongshu.com/",
+    "note": "社区与商业化"
+  },
+  {
+    "id": "bilibili",
+    "name": "哔哩哔哩",
+    "industry": "互联网",
+    "cities": ["上海", "北京"],
+    "tags": ["研发", "产品", "运营", "游戏", "数据分析"],
+    "keywords": ["Python", "运营", "产品", "游戏", "数据分析"],
+    "url": "https://jobs.bilibili.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "antgroup",
+    "name": "蚂蚁集团",
+    "industry": "金融科技",
+    "cities": ["杭州", "上海", "北京", "深圳", "广州", "成都", "香港", "新加坡"],
+    "tags": ["研发", "AI", "产品", "数据分析", "管培", "风控"],
+    "keywords": ["Java", "Python", "AI", "数据分析", "产品", "风控"],
+    "url": "https://talent.antgroup.com/",
+    "note": "校招含技术、产品、管培等"
+  },
+  {
+    "id": "pinduoduo",
+    "name": "拼多多 / Temu",
+    "industry": "互联网",
+    "cities": ["上海", "深圳"],
+    "tags": ["研发", "产品", "运营", "数据分析", "增长"],
+    "keywords": ["Java", "Python", "数据分析", "运营", "增长"],
+    "url": "https://careers.pinduoduo.com/",
+    "note": "请确认校招频道是否开放"
+  },
+  {
+    "id": "yuewen",
+    "name": "阅文集团",
+    "industry": "互联网",
+    "cities": ["上海"],
+    "tags": ["产品", "运营", "编辑", "数据分析"],
+    "keywords": ["运营", "产品", "数据分析"],
+    "url": "https://campus.yuewen.com/school",
+    "note": "网文与内容生态"
+  },
+  {
+    "id": "mihoyo",
+    "name": "米哈游",
+    "industry": "游戏",
+    "cities": ["上海", "北京"],
+    "tags": ["游戏", "研发", "产品", "设计", "运营"],
+    "keywords": ["游戏", "产品", "运营", "C++", "设计"],
+    "url": "https://jobs.mihoyo.com/#/campus",
+    "note": "PC 亦可试 campus.mihoyo.com"
+  },
+  {
+    "id": "lilith",
+    "name": "莉莉丝游戏",
+    "industry": "游戏",
+    "cities": ["上海"],
+    "tags": ["游戏", "研发", "产品", "运营", "数据分析"],
+    "keywords": ["游戏", "产品", "运营", "数据分析"],
+    "url": "https://lilithgames.jobs.feishu.cn/",
+    "note": "飞书招聘页，注意筛选校招"
+  },
+  {
+    "id": "perfectworld",
+    "name": "完美世界",
+    "industry": "游戏",
+    "cities": ["北京", "上海"],
+    "tags": ["游戏", "研发", "产品", "运营"],
+    "keywords": ["游戏", "产品", "运营"],
+    "url": "https://jobs.pwrd.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "oppo",
+    "name": "OPPO",
+    "industry": "消费电子",
+    "cities": ["东莞", "深圳", "上海", "成都"],
+    "tags": ["研发", "产品", "设计", "供应链", "数据分析"],
+    "keywords": ["Java", "产品", "数据分析"],
+    "url": "https://careers.oppo.com/campus",
+    "note": "硬件与软件岗"
+  },
+  {
+    "id": "vivo",
+    "name": "vivo",
+    "industry": "消费电子",
+    "cities": ["东莞", "深圳", "南京", "北京"],
+    "tags": ["研发", "产品", "设计", "供应链"],
+    "keywords": ["Java", "产品", "设计"],
+    "url": "https://hr.vivo.com/",
+    "note": "请进入校园招聘"
+  },
+  {
+    "id": "dji",
+    "name": "大疆",
+    "industry": "硬件 / 机器人",
+    "cities": ["深圳", "北京", "上海"],
+    "tags": ["研发", "算法", "产品", "设计"],
+    "keywords": ["C++", "算法", "产品"],
+    "url": "https://we.dji.com/zh-CN/campus",
+    "note": "校招与实习分频道"
+  },
+  {
+    "id": "honor",
+    "name": "荣耀",
+    "industry": "消费电子",
+    "cities": ["深圳", "北京", "上海"],
+    "tags": ["研发", "产品", "供应链", "销售"],
+    "keywords": ["Java", "产品"],
+    "url": "https://career.honor.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "lenovo",
+    "name": "联想",
+    "industry": "科技",
+    "cities": ["北京", "上海", "深圳", "合肥"],
+    "tags": ["研发", "产品", "销售", "供应链"],
+    "keywords": ["产品", "销售", "数据分析"],
+    "url": "https://talent.lenovo.com.cn/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "ctrip",
+    "name": "携程",
+    "industry": "互联网",
+    "cities": ["上海", "北京"],
+    "tags": ["研发", "产品", "运营", "数据分析"],
+    "keywords": ["Java", "Python", "SQL", "数据分析", "产品"],
+    "url": "https://campus.ctrip.com/",
+    "note": "出行数据与产品岗"
+  },
+  {
+    "id": "shein",
+    "name": "SHEIN",
+    "industry": "跨境电商",
+    "cities": ["广州", "南京", "深圳"],
+    "tags": ["运营", "产品", "数据分析", "供应链", "增长"],
+    "keywords": ["数据分析", "运营", "增长", "SQL", "Excel"],
+    "url": "https://career.shein.com/",
+    "note": "跨境与供应链"
+  },
+  {
+    "id": "shopee",
+    "name": "Shopee / Sea",
+    "industry": "跨境电商",
+    "cities": ["深圳", "上海", "新加坡"],
+    "tags": ["运营", "产品", "数据分析", "研发", "增长"],
+    "keywords": ["数据分析", "运营", "产品", "SQL"],
+    "url": "https://careers.shopee.sg/",
+    "note": "华南岗位常见于深圳"
+  },
+  {
+    "id": "catl",
+    "name": "宁德时代",
+    "industry": "新能源",
+    "cities": ["宁德", "上海", "深圳", "宜宾"],
+    "tags": ["研发", "制造", "供应链", "数据分析"],
+    "keywords": ["数据分析", "制造", "Python"],
+    "url": "https://career.catl.com/",
+    "note": "制造与研发并重"
+  },
+  {
+    "id": "byd",
+    "name": "比亚迪",
+    "industry": "新能源车",
+    "cities": ["深圳", "西安", "长沙", "合肥"],
+    "tags": ["研发", "制造", "销售", "供应链"],
+    "keywords": ["研发", "销售"],
+    "url": "https://job.byd.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "li-auto",
+    "name": "理想汽车",
+    "industry": "新能源车",
+    "cities": ["北京", "上海", "常州"],
+    "tags": ["研发", "产品", "运营", "数据分析"],
+    "keywords": ["产品", "数据分析", "Python"],
+    "url": "https://www.lixiang.com/recruit",
+    "note": "官网招聘页"
+  },
+  {
+    "id": "nio",
+    "name": "蔚来",
+    "industry": "新能源车",
+    "cities": ["上海", "合肥", "北京"],
+    "tags": ["研发", "产品", "运营", "设计"],
+    "keywords": ["产品", "研发", "设计"],
+    "url": "https://campus.nio.com/",
+    "note": "校园招聘入口"
+  },
+  {
+    "id": "cmb",
+    "name": "招商银行",
+    "industry": "银行",
+    "cities": ["深圳", "上海", "北京", "杭州", "广州"],
+    "tags": ["管培", "金融", "数据分析", "研发", "风控"],
+    "keywords": ["金融", "数据分析", "管培", "Python", "SQL"],
+    "url": "https://career.cmbchina.com/",
+    "note": "总行与分行校招分项目"
+  },
+  {
+    "id": "pingan",
+    "name": "中国平安",
+    "industry": "金融",
+    "cities": ["深圳", "上海", "北京"],
+    "tags": ["管培", "金融", "数据分析", "研发", "风控"],
+    "keywords": ["金融", "数据分析", "管培", "风控"],
+    "url": "https://job.pingan.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "cicc",
+    "name": "中金公司",
+    "industry": "证券",
+    "cities": ["北京", "上海", "深圳", "香港"],
+    "tags": ["投行", "研究", "销售", "量化"],
+    "keywords": ["金融", "研究", "量化", "Excel"],
+    "url": "https://campus.cicc.com/",
+    "note": "校招竞争激烈，学历门槛高"
+  },
+  {
+    "id": "citics",
+    "name": "中信证券",
+    "industry": "证券",
+    "cities": ["北京", "上海", "深圳"],
+    "tags": ["投行", "研究", "销售", "量化"],
+    "keywords": ["金融", "研究", "量化"],
+    "url": "https://job.citics.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "htsc",
+    "name": "华泰证券",
+    "industry": "证券",
+    "cities": ["南京", "上海", "北京", "深圳"],
+    "tags": ["投行", "研究", "IT", "量化"],
+    "keywords": ["金融", "研究", "Python", "量化"],
+    "url": "https://job.htsc.com.cn/",
+    "note": "科技与研究岗"
+  },
+  {
+    "id": "wind",
+    "name": "万得 Wind",
+    "industry": "金融数据",
+    "cities": ["上海", "北京", "深圳"],
+    "tags": ["客户服务", "数据分析", "产品", "销售"],
+    "keywords": ["金融", "Wind", "客户服务", "数据分析"],
+    "url": "https://www.wind.com.cn/",
+    "note": "金融终端与数据服务，招聘入口以官网「加入我们」为准"
+  },
+  {
+    "id": "10jqka",
+    "name": "同花顺",
+    "industry": "金融科技",
+    "cities": ["杭州"],
+    "tags": ["研发", "产品", "运营", "数据分析"],
+    "keywords": ["Python", "金融", "产品", "数据分析"],
+    "url": "https://job.10jqka.com.cn/",
+    "note": "互联网金融产品"
+  },
+  {
+    "id": "fanruan",
+    "name": "帆软",
+    "industry": "软件",
+    "cities": ["南京", "上海", "北京", "深圳", "广州", "成都"],
+    "tags": ["解决方案", "产品", "数据分析", "销售"],
+    "keywords": ["帆软", "FineReport", "FineBI", "数据分析", "解决方案", "SQL"],
+    "url": "https://www.fanruan.com/about/join",
+    "note": "BI / 报表实施与解决方案"
+  },
+  {
+    "id": "wps",
+    "name": "金山办公 WPS",
+    "industry": "软件",
+    "cities": ["珠海", "北京", "武汉", "广州"],
+    "tags": ["研发", "产品", "运营", "AI"],
+    "keywords": ["产品", "AI", "运营"],
+    "url": "https://www.wps.cn/learning/joinus",
+    "note": "办公套件与 AI"
+  },
+  {
+    "id": "iflytek",
+    "name": "科大讯飞",
+    "industry": "AI",
+    "cities": ["合肥", "北京", "上海", "深圳"],
+    "tags": ["研发", "算法", "AI", "产品", "销售"],
+    "keywords": ["AI", "算法", "产品", "Python"],
+    "url": "https://www.iflytek.com/joinus",
+    "note": "语音与教育信息化"
+  },
+  {
+    "id": "sangfor",
+    "name": "深信服",
+    "industry": "网络安全",
+    "cities": ["深圳", "长沙", "北京"],
+    "tags": ["研发", "安全", "销售", "解决方案"],
+    "keywords": ["安全", "解决方案", "销售"],
+    "url": "https://hr.sangfor.com/",
+    "note": "请筛选校园招聘"
+  },
+  {
+    "id": "hikvision",
+    "name": "海康威视",
+    "industry": "安防 / 硬件",
+    "cities": ["杭州", "重庆", "武汉"],
+    "tags": ["研发", "算法", "销售", "供应链"],
+    "keywords": ["C++", "算法", "销售"],
+    "url": "https://campus.hikvision.com/",
+    "note": "校园招聘入口"
+  },
+  {
+    "id": "microsoft",
+    "name": "微软",
+    "industry": "科技",
+    "cities": ["北京", "上海", "苏州", "深圳"],
+    "tags": ["研发", "产品", "咨询", "销售"],
+    "keywords": ["C++", "Python", "产品"],
+    "url": "https://careers.microsoft.com/v2/global/en/home.html",
+    "note": "Students/Campus 频道；页面为英文"
+  },
+  {
+    "id": "shokz",
+    "name": "韶音 Shokz",
+    "industry": "消费电子",
+    "cities": ["深圳"],
+    "tags": ["管培", "市场", "产品", "供应链"],
+    "keywords": ["管培", "市场", "产品"],
+    "url": "https://www.shokz.com.cn/",
+    "note": "招聘入口以官网 / 官方渠道为准"
+  }
+]

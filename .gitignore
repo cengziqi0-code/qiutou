@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# 本地数据：简历原文、数据库、上传文件，禁止进仓库
+data/qiutou.db
+data/uploads/
+*.db
+.env
+*.csv
+*.xlsx
+data/feishu-profile/
+.playwright-feishu/

@@ -1,0 +1,10 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+data/qiutou.db
+data/uploads
+data/feishu-profile
+*.csv
+*.xlsx

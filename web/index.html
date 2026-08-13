@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>秋投 · 本地秋招投递台</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="masthead">
+        <div>
+          <p class="kicker">QIU TOU · LOCAL FIRST</p>
+          <h1>秋投</h1>
+          <p class="lede">
+            本地秋招投递台：导入岗位表 → 上传简历 → 按关键词筛选 → 填完打钩。
+            简历和投递记录只存在这台电脑，不要把带数据的实例暴露到公网。
+          </p>
+        </div>
+        <dl class="stats" id="stats">
+          <div><dt>简历</dt><dd id="stat-resumes">0</dd></div>
+          <div><dt>推荐</dt><dd id="stat-match">—</dd></div>
+          <div><dt>已投</dt><dd id="stat-applied">0</dd></div>
+        </dl>
+      </header>
+
+      <section class="resumes" aria-label="简历库">
+        <div class="section-head">
+          <h2>简历</h2>
+          <label class="upload">
+            上传简历
+            <input id="file" type="file" accept=".pdf,.docx,.html,.htm,.md,.txt" multiple />
+          </label>
+        </div>
+        <p class="hint">支持 PDF / Word / HTML / Markdown / TXT。可以挂好几份定向简历，匹配时选其中一份。</p>
+        <div id="resume-list" class="resume-list"></div>
+        <div id="keyword-box" class="keyword-box hidden"></div>
+        <div id="jd-box" class="keyword-box hidden">
+          <p class="kw-label">打开官网后，把岗位 JD 粘进来，看这份简历命中了哪些词</p>
+          <textarea id="jd-text" rows="5" placeholder="粘贴岗位职责 / 任职要求原文"></textarea>
+          <div class="actions">
+            <button class="btn primary" id="jd-match" type="button">对照当前简历</button>
+          </div>
+          <div id="jd-result"></div>
+        </div>
+      </section>
+
+      <nav class="tabs" aria-label="视图">
+        <button class="tab is-on" data-tab="match">匹配岗位</button>
+        <button class="tab" data-tab="portals">官网目录</button>
+        <button class="tab" data-tab="log">投递记录</button>
+        <button class="tab" data-tab="add">添加官网</button>
+      </nav>
+
+      <section id="view-match" class="view">
+        <div class="import-bar">
+          <label class="upload">
+            导入岗位表
+            <input id="jobs-file" type="file" accept=".csv,.xlsx,.xlsm,.txt" />
+          </label>
+          <p class="hint" id="jobs-hint">
+            最短路径：启动后应已有岗位 → 上传自己的简历 → 勾选已投。打钩只存在这台电脑。也可重新导入 CSV / Excel 覆盖本机岗位。
+          </p>
+        </div>
+        <div class="filters">
+          <input id="q" type="search" placeholder="搜公司 / 岗位 / 行业" />
+          <select id="city"></select>
+          <select id="tag"></select>
+          <select id="cohort"></select>
+          <select id="education">
+            <option value="">全部学历</option>
+            <option value="本科">含本科</option>
+            <option value="硕士">含硕士</option>
+            <option value="博士">含博士</option>
+          </select>
+          <label class="check">
+            <input id="hide-applied" type="checkbox" />
+            隐藏已投
+          </label>
+          <label class="check">
+            <input id="hide-expired" type="checkbox" />
+            隐藏已截止
+          </label>
+          <label class="score-lab">
+            最低匹配
+            <input id="min-score" type="range" min="0" max="80" step="5" value="0" />
+            <span id="min-score-val">0</span>
+          </label>
+        </div>
+        <div id="company-list" class="cards"></div>
+      </section>
+
+      <section id="view-portals" class="view hidden">
+        <p class="hint">补充用的校招官网入口，不是主数据。筛岗请用「匹配岗位」里导入的表。</p>
+        <div id="portal-list" class="cards"></div>
+      </section>
+
+      <section id="view-log" class="view hidden">
+        <div id="log-list" class="log-list"></div>
+      </section>
+
+      <section id="view-add" class="view hidden">
+        <form id="add-form" class="add-form">
+          <label>公司名 <input name="name" required placeholder="例如：某某科技" /></label>
+          <label>校招官网 URL <input name="url" required type="url" placeholder="https://" /></label>
+          <label>行业 <input name="industry" placeholder="互联网 / 游戏 / 金融" /></label>
+          <label>城市（逗号分隔） <input name="cities" placeholder="深圳,广州" /></label>
+          <label>方向标签（逗号分隔） <input name="tags" placeholder="数据分析,产品" /></label>
+          <label>匹配关键词（逗号分隔） <input name="keywords" placeholder="Python,SQL" /></label>
+          <label>备注 <input name="note" placeholder="网申截止日期、邮箱等" /></label>
+          <button type="submit">写入本地目录</button>
+        </form>
+        <p class="hint">内置目录在仓库 <code>data/companies.json</code>，改完可给开源项目提 PR。这里添加的只留在你这台机器。</p>
+      </section>
+
+      <footer class="foot">
+        开源本地工具。不要把带简历的实例映射到公网。岗位是否在招以官网为准。
+      </footer>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
